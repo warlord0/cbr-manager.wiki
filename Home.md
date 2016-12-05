@@ -22,7 +22,7 @@ Ok, so you've not run away. If you want to grab the code and run it you'll need 
 
 1. Create a folder to put the code into or use your existing github folder
 1. Download the source using `$ git clone https://github.com/warlord0/cbr-manager`
-1. Choose a branch, dev or master `$ git checkout dev`
+1. Choose a branch, [dev](https://github.com/warlord0/cbr-manager/tree/dev) or [master](https://github.com/warlord0/cbr-manager) `$ git checkout dev`
 1. Enter the cbr-manager folder `$ cd cbr-manager`
 1. Install the project dependencies using `$ npm install`
 1. Run it `$ npm start`
