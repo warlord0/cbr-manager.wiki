@@ -1,6 +1,6 @@
 The reader displays the images from a comic book archive. They will be displayed either 1,2 or 3 at a time depending on the width of the browser. This is responsive so will change based on resizing the window.
 
-# Page Navigation
+## Page Navigation
 
 At the left and right of the window are some transparent navigation buttons so you can scroll the content left and right through the pages of the archive. You can also navigate pages using PGUP, PGDN, Left Arrow, Right Arrow or using the Mouse Wheel.
 
