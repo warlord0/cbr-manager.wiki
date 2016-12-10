@@ -6,9 +6,13 @@ At the left and right of the window are some transparent navigation buttons so y
 
 ## Thumbnail Navigation
 
-You can get a thumbnail view of the pages in the archive using the transparent button in the bottom right. This toggles the display of thumbnails.
+You can get a thumbnail view of the pages in the archive just by moving the mouse into the lower section of the window. This toggles the display of thumbnails, so move the mouse up and out and they'll slide back out.
 
 Clicking on one of the thumbnails will take you directly to that page in the reader.
+
+You can slide the thumbnails to the left/right using the buttons on the edges of the screen.
+
+![Reader with thumbnails](https://github.com/warlord0/cbr-manager/blob/master/docs/images/cbr-manager04.png?raw=true)
 
 ### Technical Details
 
