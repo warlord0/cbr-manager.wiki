@@ -14,7 +14,7 @@ The browser makes use of a number of Open Source Node.js modules from [NPMJS](ht
 
 ## Here be Dragons!
 
-At this stage it is very much a work in progress. Much of the functionality is incomplete or non-functional and certainly not tested. So you have been warned enter at your own risk.
+At this stage it is very much a work in progress. As time goes by it becomes more stable and things are starting to look more as I'd like them to. But it's still not a finished product, so please treat it as such and report any issues on the issues tab.
 
 ## Getting Started
 
