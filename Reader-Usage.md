@@ -16,8 +16,8 @@ You can slide the thumbnails to the left/right using the buttons on the edges of
 
 ### Technical Details
 
-The reader extract each page of the archive into a temporary folder within your systems temporary folder. The files from the archive  are all extracted to the same directory, no structure of the archive is honored as all we require are the images.
+The reader extracts each page of the archive into a temporary folder within your systems temporary folder. The files from the archive  are all extracted to the same directory, no structure of the archive is honored as all we require are the images.
 
 These images are then added to the readers content in the order they appear in the file system.
 
-When the reader is close the temporary folder is deleted.
+When the reader is closed the temporary folder is deleted.
