@@ -8,7 +8,7 @@ You can customise the browser display by placing a file named `folder.jpg` or `f
 
 ### Technical Details
 
-The cover pages are cached upon first use. So if you've already visited that folder the covers will load pretty quickly from the cache. The covers are extracted from the comic book archive and resized before being cached in the ./coverscache folder. The cache files are stored as the MD5 hash of the file name and then into a sub-folder matching the first two characters of that hash. This is so the cache folders don't get too large in terms of number of files stored in each folder.
+The cover pages are cached upon first use. So if you've already visited that folder the covers will load pretty quickly from the cache. The covers are extracted from the comic book archive and resized before being cached in the ./covercache folder. The cache files are stored names as the MD5 hash of the original Comic Book file name and then into a sub-folder matching the first two characters of that hash. This is so the cache folders don't get too large in terms of number of files stored in each folder.
 
 ### Future Plans
 
