@@ -24,4 +24,4 @@ This package makes use of a number of other Open Source packages, many of which 
 
 [Owl.Carousel.Thumbs](https://github.com/gijsroge/OwlCarousel2-Thumbs) - Thumbnail viewer for Owl.Carousel2
 
-[CoffeeScript](http://coffeescript.org/)
+[CoffeeScript](http://coffeescript.org/) - Script language that "compiles" into JavaScript
